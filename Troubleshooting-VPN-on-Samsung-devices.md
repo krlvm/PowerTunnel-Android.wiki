@@ -5,7 +5,7 @@ The problem is related to multi-user configuration, the cause of the problem can
 
 ### Resolving the problem
 1. [Install ADB](https://www.xda-developers.com/install-adb-windows-macos-linux/)
-2. Enable USB Debugging on your device
+2. [Enable USB Debugging on your device](https://developer.android.com/studio/debug/dev-options)
 3. Connect your device in to PC using an USB cable
 4. Execute this command:\
 `adb shell pm grant ru.krlvm.powertunnel.android android.permission.INTERACT_ACROSS_USERS`
